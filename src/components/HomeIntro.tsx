@@ -1,5 +1,7 @@
+import Link from 'next/link'
 import styles from '../styles/HomeIntro.module.css'
 import '../app/globals.css'
+import Nap from './Nap'
 
 function HomeIntro() {
   return (
@@ -17,8 +19,8 @@ function HomeIntro() {
           HTML, CSS, JavaScript, TypeScript, React, node.js, Next.js, Strapi,
           Sanity, etc etc
         </p>
-        <p>nap</p>
-        <p>socials</p>
+        <Nap />
+
         <p>nav</p>
       </div>
     </section>

@@ -1,0 +1,32 @@
+.nap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.intro_email {
+  font-size: 20px;
+  /* margin-bottom: 1rem; */
+}
+
+.social_link {
+  margin-right: 1rem;
+}
+
+.socials a.social_link {
+  display: inline-block;
+  font-size: 22px;
+  color: #222;
+  margin-right: 40px;
+}
+
+.socials a.social_link:hover {
+  color: #f630c4;
+  transform: rotate(10deg);
+}
+
+.socials a.social_link .fa {
+  font-size: 45px;
+  color: #fff;
+}

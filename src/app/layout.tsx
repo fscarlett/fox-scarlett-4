@@ -14,7 +14,7 @@ const ibmPlexSans = IBM_Plex_Sans({
 })
 
 export const metadata: Metadata = {
-  title: 'Fox Scarlett | Web Developer',
+  title: 'Fox Scarlett | Web App Developer',
   description:
     'Web Developer since 2015. JS, TS, React, Next.js, node, CMS, PHP',
 }
