@@ -10,13 +10,14 @@ function WorkCard({ workItem }) {
       <div className={styles['content-wrapper']}>
         <h3>{workItem.title}</h3>
         <p>{workItem.summary}</p>
+        <p>Design by: {workItem.designer}</p>
         <p>{workItem.caseStudy}</p>
         <Link
-          href={workItem.liveLink}
+          href={workItem?.liveLink}
           target='_blank'
           rel='noopener noreferrer'
         >
-          Live Link
+          {workItem?.liveLink ? 'Visit Live Site' : ''}
         </Link>
       </div>
       <Image

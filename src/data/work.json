@@ -1,23 +1,82 @@
 [
   {
-    "title": "Project 1",
-    "summary": "Description of project 1",
+    "title": "Bond Carbon Calculator App",
+    "summary": "A SaaS web app to show the carbon impact of landscape design projects. Front end: React/Next.js with MUI & CSS Modules hosted on Vercel, back end: Strapi headless CMS hosted on Heroku. Heavy use of Cloudinary integration to provide large report downloads. Subscription features via Stripe.",
+    "designer": "Flight LLC",
     "caseStudy": "1 para case study",
     "image": "https://placehold.co/600x400/png",
-    "liveLink": "live link url 1"
+    "liveLink": ""
   },
   {
-    "title": "Project 2",
-    "summary": "Description of project 2",
+    "title": "Ventra Health",
+    "summary": "WordPress site for major healthcare industry Revenue Cycle Management corporation, custom child theme built with GeneratePress / GenerateBlocks, including a suite of custom Gutenberg Blocks matching the design modules, to make adding new content easily follow the design system.",
+    "designer": "Polytechnic",
     "caseStudy": "1 para case study",
     "image": "https://placehold.co/600x400/png",
-    "liveLink": "live link url 2"
+    "liveLink": "https://www.ventrahealth.com"
   },
   {
-    "title": "Project 3",
-    "summary": "Description of project 3",
+    "title": "IDVerse",
+    "summary": "WordPress site for international facial verification company, custom child theme built with GenerateBlocks to allow the client to add and control content to a high degree.",
+    "designer": "Polytechnic",
     "caseStudy": "1 para case study",
     "image": "https://placehold.co/600x400/png",
-    "liveLink": "live link url 3"
+    "liveLink": ""
+  },
+  {
+    "title": "Landpaths",
+    "summary": "WordPress site for a nature outreach nonprofit. Uses ACF for all content elements. Custom child theme for Astra.",
+    "designer": "Flight LLC",
+    "caseStudy": "1 para case study",
+    "image": "https://placehold.co/600x400/png",
+    "liveLink": "https://www.landpaths.org/get-kids-outside/"
+  },
+  {
+    "title": "Isings Culligan",
+    "summary": "WordPress sites for a multi-location Culligan franchise. Custom theme using custom post types and ACF. I wrote a plugin to integrate with the home office CRM.",
+    "designer": "Provaro Marketing",
+    "caseStudy": "1 para case study",
+    "image": "https://placehold.co/600x400/png",
+    "liveLink": "https://www.isingsculligan.com"
+  },
+  {
+    "title": "SPK Associates",
+    "summary": "WordPress site for a packaging / display design and production house with major brand clients. Custom child theme of GeneratePress.",
+    "designer": "Fox Scarlett",
+    "caseStudy": "1 para case study",
+    "image": "https://placehold.co/600x400/png",
+    "liveLink": "https://www.spkassociates.com"
+  },
+  {
+    "title": "Shop Petaluma",
+    "summary": "WordPress site to act as a live directory of local businesses in Petaluma, CA. Custom theme using custom post types, ACF and some interesting query filters to provide neighborhood focused pages.",
+    "designer": "The Design Guild / Morgan Parrish",
+    "caseStudy": "1 para case study",
+    "image": "https://placehold.co/600x400/png",
+    "liveLink": ""
+  },
+  {
+    "title": "Goebel Construction",
+    "summary": "WordPress site for a construction company with major corporate and government clients. Built with page builder theme.",
+    "designer": "The Design Guild / Morgan Parrish",
+    "caseStudy": "1 para case study",
+    "image": "https://placehold.co/600x400/png",
+    "liveLink": "https://www.goebelconstructioninc.com/"
+  },
+  {
+    "title": "Townsy",
+    "summary": "Web app for a community involvement startup including marketplace, volunteer opportunity board, events listing and local news service for Sebastopol CA. Custom WordPress theme using a large number of custom post types and ACF. Merch and product sales with WooCommerce.",
+    "designer": "Townsy / Laura Hagar",
+    "caseStudy": "1 para case study",
+    "image": "https://placehold.co/600x400/png",
+    "liveLink": ""
+  },
+  {
+    "title": "Dana Melton Photography",
+    "summary": "Photographer portfolio in node.js using EJS.",
+    "designer": "Fox Scarlett",
+    "caseStudy": "1 para case study",
+    "image": "https://placehold.co/600x400/png",
+    "liveLink": "https://www.danamelton.com"
   }
 ]

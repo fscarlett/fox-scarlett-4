@@ -18,3 +18,9 @@
   gap: 10px;
   align-items: flex-start;
 }
+
+.work-card h3 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}

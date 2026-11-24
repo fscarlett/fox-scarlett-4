@@ -9,7 +9,7 @@ function WorkSection() {
     <section className={clsx(styles['work-section'])}>
       <div className='container'>
         <h2>Work</h2>
-        <p>These are the works .</p>
+        <p>Selected work built entirely or primarily by me.</p>
         {workData.map((workItem, index) => (
           <WorkCard key={index} workItem={workItem} />
         ))}
