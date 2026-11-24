@@ -1,17 +1,22 @@
 [
   {
-    "title": "Job 1",
-    "dates": "job 1 dates",
-    "body": "job 1 description"
+    "title": "Web Developer, Freelance",
+    "dates": "January 2015 - Present",
+    "body": "I provide JavaScript ecosystem eg React, Next.js, node.js etc, Headless CMS eg Strapi, Sanity, WordPress and other development services for enterprise clients, SMB, ecommerce, design agencies, and marketing companies. I build and modify custom themes, plugins and apps including custom Gutenberg blocks as well as third party integrations and content management. I set up and maintain hosting on Vercel, Heroku, Netlify, Render, WPEngine, Flywheel, Cloudflare, cPanel, etc. I work with designers, managers, client stakeholders and other developers to design, build and maintain beautiful, responsive, highly performant, high conversion, SEO friendly, secure and accessible websites and web apps, using tools such as VS Code, Github Copilot, Claude Code, Tailwind, Sublime, vim, git, bash, zsh, Jira, Basecamp, Local, GeneratePress, ACF."
   },
   {
-    "title": "Job 2",
-    "dates": "job 2 dates",
-    "body": "job 2 description"
+    "title": "Full Stack Lead Web Developer (Contract), Sandbox, Sebastopol CA",
+    "dates": "September 2022 - April 2026",
+    "body": "I architected, built, expanded and maintained a carbon impact calculator web app for the landscape design space. During the discovery and development process I took the product from the previous MVP that was buggy and hard to use to a performant and user-friendly experience. The app used a headless JS stack: React/Next.js/Vercel - Strapi/Heroku; using MUI, Cloudinary and Stripe. I was able to replace the charting library we used at launch with components relying on pure CSS, eliminating a problematic dependency and the biggest performance bottleneck. I also built and maintained a custom theme for the company's WordPress website. I worked directly with the founder as technical lead."
   },
   {
-    "title": "Job 3",
-    "dates": "job 3 dates",
-    "body": "job 3 description"
+    "title": "Full Stack Lead Web Developer (Contract), Flight LLC, Santa Rosa CA",
+    "dates": "March 2018 - September 2022",
+    "body": "I built and maintained SMB and nonprofit web apps and websites in WordPress, React / Next.js, node.js, and Shopify. Flight LLC was a design-driven branding and development agency. I worked directly under the technical and design founders and collaborated with many other contractor roles to deliver high quality, accessible and converting web experiences. I built custom themes and apps from mockups and modified existing themes. I worked with major WordPress themes and page builders as well as building custom themes using underscores and ACF. I set up and maintained hosting on various providers including Vercel, Heroku, cPanel (eg Siteground), and WPEngine."
+  },
+  {
+    "title": "Web Developer, TIV Branding, Santa Rosa CA",
+    "dates": "May 2016 - March 2018",
+    "body": "I built and maintained enterprise and SMB websites on WordPress, Drupal and other technologies. All work used custom themes including underscores, Bootstrap, ACF, Gravity Forms and other major plugins and integrations. TIV hosts approximately 200 SMB sites on CentOS (linux) running on Rackspace / Plesk. I built custom themes start to finish from Photoshop mockups and performed fast-turnaround updates and maintenance on WordPress and Drupal sites. I also worked on Shopify, Craft CMS and Rails sites."
   }
 ]
