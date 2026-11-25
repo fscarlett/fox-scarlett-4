@@ -5,6 +5,8 @@ import styles from '../styles/WorkCard.module.css'
 import '../app/globals.css'
 
 function WorkCard({ workItem }) {
+  const imgHt = workItem?.imageHeight ? workItem.imageHeight : 340
+
   return (
     <div className={styles['work-card']}>
       <div className={styles['content-wrapper']}>
@@ -20,12 +22,15 @@ function WorkCard({ workItem }) {
           {workItem?.liveLink ? 'Visit Live Site' : ''}
         </Link>
       </div>
-      <Image
-        src={workItem.image}
-        alt={workItem.title}
-        width={600}
-        height={400}
-      />
+      <div className='image-wrapper'>
+        <Image
+          src={workItem.image}
+          alt={workItem.title}
+          width={600}
+          height={imgHt}
+          // style={{ width: '100%', height: 'auto' }}
+        />
+      </div>
     </div>
   )
 }

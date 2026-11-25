@@ -4,7 +4,8 @@
     "summary": "A SaaS web app to show the carbon impact of landscape design projects. Front end: React/Next.js with MUI & CSS Modules hosted on Vercel, back end: Strapi headless CMS hosted on Heroku. Heavy use of Cloudinary integration to provide large report downloads. Subscription features via Stripe.",
     "designer": "Flight LLC",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582227/fox-4-screenshots/BOND-main-calculator-scrnli_900_f1lwos.png",
+    "imageHeight": 310,
     "liveLink": ""
   },
   {
@@ -12,7 +13,8 @@
     "summary": "WordPress site for major healthcare industry Revenue Cycle Management corporation, custom child theme built with GeneratePress / GenerateBlocks, including a suite of custom Gutenberg Blocks matching the design modules, to make adding new content easily follow the design system.",
     "designer": "Polytechnic",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582286/fox-4-screenshots/ventra-health-ss-900_eprsyd.png",
+    "imageHeight": 310,
     "liveLink": "https://www.ventrahealth.com"
   },
   {
@@ -20,7 +22,8 @@
     "summary": "WordPress site for international facial verification company, custom child theme built with GenerateBlocks to allow the client to add and control content to a high degree.",
     "designer": "Polytechnic",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582262/fox-4-screenshots/idverse-screenshot-above-fold_riglsl.png",
+    "imageHeight": 310,
     "liveLink": ""
   },
   {
@@ -28,7 +31,8 @@
     "summary": "WordPress site for a nature outreach nonprofit. Uses ACF for all content elements. Custom child theme for Astra.",
     "designer": "Flight LLC",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582263/fox-4-screenshots/landpaths-screenshot-orig-900_cyj4se.png",
+    "imageHeight": 350,
     "liveLink": "https://www.landpaths.org/get-kids-outside/"
   },
   {
@@ -36,7 +40,8 @@
     "summary": "WordPress sites for a multi-location Culligan franchise. Custom theme using custom post types and ACF. I wrote a plugin to integrate with the home office CRM.",
     "designer": "Provaro Marketing",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582262/fox-4-screenshots/isings-screenshot-900-compressor_ezr3b8.png",
+    "imageHeight": 430,
     "liveLink": "https://www.isingsculligan.com"
   },
   {
@@ -44,7 +49,8 @@
     "summary": "WordPress site for a packaging / display design and production house with major brand clients. Custom child theme of GeneratePress.",
     "designer": "Fox Scarlett",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582285/fox-4-screenshots/spk-ss-900_vdrvmm.png",
+    "imageHeight": 340,
     "liveLink": "https://www.spkassociates.com"
   },
   {
@@ -52,7 +58,8 @@
     "summary": "WordPress site to act as a live directory of local businesses in Petaluma, CA. Custom theme using custom post types, ACF and some interesting query filters to provide neighborhood focused pages.",
     "designer": "The Design Guild / Morgan Parrish",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582284/fox-4-screenshots/shop-petaluma-screenshot-1500-compressor_gkss7g.png",
+    "imageHeight": 340,
     "liveLink": ""
   },
   {
@@ -60,7 +67,8 @@
     "summary": "WordPress site for a construction company with major corporate and government clients. Built with page builder theme.",
     "designer": "The Design Guild / Morgan Parrish",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582227/fox-4-screenshots/goebel-screenshot-900_sinjq8.png",
+    "imageHeight": 340,
     "liveLink": "https://www.goebelconstructioninc.com/"
   },
   {
@@ -68,7 +76,8 @@
     "summary": "Web app for a community involvement startup including marketplace, volunteer opportunity board, events listing and local news service for Sebastopol CA. Custom WordPress theme using a large number of custom post types and ACF. Merch and product sales with WooCommerce.",
     "designer": "Townsy / Laura Hagar",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582283/fox-4-screenshots/ScreenShotTownsy-compressor_yeryvn.png",
+    "imageHeight": 340,
     "liveLink": ""
   },
   {
@@ -76,7 +85,8 @@
     "summary": "Photographer portfolio in node.js using EJS.",
     "designer": "Fox Scarlett",
     "caseStudy": "1 para case study",
-    "image": "https://placehold.co/600x400/png",
+    "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582263/fox-4-screenshots/melton-screenshot-900_fdap9w.png",
+    "imageHeight": 360,
     "liveLink": "https://www.danamelton.com"
   }
 ]

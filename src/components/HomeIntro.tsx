@@ -14,10 +14,10 @@ function HomeIntro() {
           experiences since 2015. I&apos;m committed to working with design,
           product, and engineering team members to create high quality products.
         </p>
-        <h3>Javascript Web Apps, Headless CMS</h3>
+        <h3>Javascript Web Apps, CMS</h3>
         <p>
           HTML, CSS, JavaScript, TypeScript, React, node.js, Next.js, Strapi,
-          Sanity, etc etc
+          WordPress, Sanity, etc etc
         </p>
         <Nap />
 

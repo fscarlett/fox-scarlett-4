@@ -1,5 +1,6 @@
 import styles from '../styles/HomeIntro.module.css'
 import '../app/globals.css'
+import Nap from './Nap'
 
 function WpIntro() {
   return (
@@ -18,8 +19,7 @@ function WpIntro() {
           HTML, CSS, JavaScript, TypeScript, React, node.js, Next.js, WordPress,
           Strapi, Sanity, etc etc
         </p>
-        <p>nap</p>
-        <p>socials</p>
+        <Nap />
         <p>nav</p>
       </div>
     </section>
