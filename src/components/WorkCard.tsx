@@ -16,6 +16,9 @@ interface WorkItem {
 
 function WorkCard({ workItem }: { workItem: WorkItem }) {
   // const imgHt = workItem?.imageHeight ? workItem.imageHeight : 340
+  const liveLinkUrl: URL = workItem?.liveLink
+    ? new URL(workItem.liveLink)
+    : new URL('about:blank')
 
   return (
     <div className={styles['work-card']}>
@@ -25,7 +28,7 @@ function WorkCard({ workItem }: { workItem: WorkItem }) {
         <p>Design by: {workItem.designer}</p>
         <p>{workItem.caseStudy}</p>
         <Link
-          href={workItem?.liveLink}
+          href={liveLinkUrl.toString()}
           target='_blank'
           rel='noopener noreferrer'
           className={styles['live-link']}
@@ -35,7 +38,7 @@ function WorkCard({ workItem }: { workItem: WorkItem }) {
       </div>
       {workItem?.liveLink ? (
         <Link
-          href={workItem?.liveLink}
+          href={liveLinkUrl.toString()}
           target='_blank'
           rel='noopener noreferrer'
           className={styles['live-link-image']}
