@@ -4,7 +4,17 @@ import Link from 'next/link'
 import styles from '../styles/ExperienceCard.module.css'
 import '../app/globals.css'
 
-function ExperienceCard({ ExpItem }) {
+interface ExperienceItem {
+  title: string
+  dates: string
+  body: string
+}
+
+interface ExperienceCardProps {
+  ExpItem: ExperienceItem
+}
+
+function ExperienceCard({ ExpItem }: ExperienceCardProps) {
   return (
     <div className={styles['experience-card']}>
       <div className={styles['content-wrapper']}>

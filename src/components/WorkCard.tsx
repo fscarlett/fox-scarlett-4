@@ -4,7 +4,17 @@ import Link from 'next/link'
 import styles from '../styles/WorkCard.module.css'
 import '../app/globals.css'
 
-function WorkCard({ workItem }) {
+interface WorkItem {
+  title?: string
+  summary?: string
+  designer?: string
+  caseStudy?: string
+  liveLink?: string
+  image?: string
+  imageHeight?: number
+}
+
+function WorkCard({ workItem }: { workItem: WorkItem }) {
   // const imgHt = workItem?.imageHeight ? workItem.imageHeight : 340
 
   return (
