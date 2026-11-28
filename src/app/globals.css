@@ -62,3 +62,9 @@ p {
   justify-content: flex-start;
   gap: 20px;
 }
+
+@media (max-width: 1100px) {
+  .container {
+    padding: 20px 5px;
+  }
+}

@@ -1,11 +1,11 @@
-import Image from 'next/image'
+// import Image from 'next/image'
 import Link from 'next/link'
 
 import styles from '../styles/WorkCard.module.css'
 import '../app/globals.css'
 
 function WorkCard({ workItem }) {
-  const imgHt = workItem?.imageHeight ? workItem.imageHeight : 340
+  // const imgHt = workItem?.imageHeight ? workItem.imageHeight : 340
 
   return (
     <div className={styles['work-card']}>
@@ -18,19 +18,38 @@ function WorkCard({ workItem }) {
           href={workItem?.liveLink}
           target='_blank'
           rel='noopener noreferrer'
+          className={styles['live-link']}
         >
           {workItem?.liveLink ? 'Visit Live Site' : ''}
         </Link>
       </div>
-      <div className='image-wrapper'>
+      {workItem?.liveLink ? (
+        <Link
+          href={workItem?.liveLink}
+          target='_blank'
+          rel='noopener noreferrer'
+          className={styles['live-link-image']}
+        >
+          <div
+            className={styles['bg-image-wrapper-linked']}
+            style={{ backgroundImage: `url(${workItem.image})` }}
+          ></div>
+        </Link>
+      ) : (
+        <div
+          className={styles['bg-image-wrapper']}
+          style={{ backgroundImage: `url(${workItem.image})` }}
+        ></div>
+      )}
+
+      {/* <div className='image-wrapper'>
         <Image
           src={workItem.image}
           alt={workItem.title}
           width={600}
           height={imgHt}
-          // style={{ width: '100%', height: 'auto' }}
         />
-      </div>
+      </div> */}
     </div>
   )
 }
