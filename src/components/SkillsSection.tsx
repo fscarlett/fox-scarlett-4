@@ -20,13 +20,19 @@ function SkillsSection() {
               <SkillsCard Skill={foxSkills['node']} />
             </li>
             <li>
-              <SkillsCard Skill={foxSkills['wordpress']} />
+              <SkillsCard Skill={foxSkills['devops']} />
             </li>
             <li>
               <SkillsCard Skill={foxSkills['concepts']} />
             </li>
             <li>
+              <SkillsCard Skill={foxSkills['architecture']} />
+            </li>
+            <li>
               <SkillsCard Skill={foxSkills['hosting']} />
+            </li>
+            <li>
+              <SkillsCard Skill={foxSkills['wordpress']} />
             </li>
             <li>
               <SkillsCard Skill={foxSkills['testing']} />
