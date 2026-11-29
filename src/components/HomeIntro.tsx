@@ -1,7 +1,7 @@
-import Link from 'next/link'
 import styles from '../styles/HomeIntro.module.css'
 import '../app/globals.css'
 import Nap from './Nap'
+import Navigation from './Navigation'
 
 function HomeIntro() {
   return (
@@ -21,7 +21,7 @@ function HomeIntro() {
         </p>
         <Nap />
 
-        <p>nav</p>
+        <Navigation />
       </div>
     </section>
   )

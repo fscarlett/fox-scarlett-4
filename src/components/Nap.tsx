@@ -22,21 +22,21 @@ function Nap() {
         </Link>
 
         <Link
-          href='https://www.instagram.com/foxontheone/'
-          target='_blank'
-          rel='noreferrer'
-          className={styles.social_link}
-        >
-          <span className='fa fa-instagram'>insta</span>
-        </Link>
-
-        <Link
           href='https://www.linkedin.com/in/fox-scarlett-7046132a/'
           target='_blank'
           rel='noreferrer'
           className={styles.social_link}
         >
           <span className='fa fa-linkedin'>linkedin</span>
+        </Link>
+
+        <Link
+          href='https://www.instagram.com/foxontheone/'
+          target='_blank'
+          rel='noreferrer'
+          className={styles.social_link}
+        >
+          <span className='fa fa-instagram'>insta</span>
         </Link>
       </p>
     </div>

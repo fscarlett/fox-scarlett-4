@@ -6,7 +6,7 @@ import workData from '../data/work.json'
 
 function WorkSection() {
   return (
-    <section className={clsx(styles['work-section'])}>
+    <section className={clsx(styles['work-section'])} id='work'>
       <div className='container'>
         <h2>Work</h2>
         <p>Selected work built entirely or primarily by me.</p>

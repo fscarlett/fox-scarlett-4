@@ -3,6 +3,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 1rem;
+  padding: 1.5rem 0;
 }
 
 .intro_email {
@@ -25,11 +26,14 @@
   font-weight: bold;
   color: #222;
   margin-right: 40px;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
 }
 
 .socials a.social_link:hover {
   color: #f630c4;
-  transform: rotate(10deg);
+  transform: rotate(7deg);
 }
 
 .socials a.social_link .fa {

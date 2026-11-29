@@ -1,0 +1,28 @@
+.nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  gap: 1rem;
+}
+
+.nav-item {
+  font-size: 1.4rem;
+  font-weight: bold;
+  padding: 0.5rem 0.8rem 0.5rem 0;
+  cursor: pointer;
+  text-decoration: underline;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #f630c4;
+  transform: rotate(7deg);
+}

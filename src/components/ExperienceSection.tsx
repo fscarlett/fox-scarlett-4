@@ -6,7 +6,7 @@ import '../app/globals.css'
 
 function ExperienceSection() {
   return (
-    <section className={styles['experience-section']}>
+    <section className={styles['experience-section']} id='exp'>
       <div className='container'>
         <h2>Experience</h2>
         {experienceData.map((item, index) => (
