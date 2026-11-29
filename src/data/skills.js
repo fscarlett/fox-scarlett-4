@@ -11,7 +11,7 @@ export const foxSkills = {
   testing: 'Jest, Vitest, RTL, Cypress, Playwright',
   sdks: 'Cloudinary SDK, Stripe SDK, Clerk',
   ui_frameworks: 'Tailwind, shadcn/ui, MUI, Bootstrap, Foundation, jQuery',
-  os: 'Bash/zsh, Mac OS, Linux(Ubuntu, CentOS)',
+  os: 'Bash/zsh, Mac OS, Linux(Ubuntu, Debian, CentOS)',
   editors: 'VS Code, Sublime Text, Vim, nano',
   collaboration:
     'Jira, Asana, Teamwork, Trello, Basecamp, Slack, Toggl, Zoom, Notion, Google Workspace',

@@ -2,3 +2,14 @@
   width: 100%;
   padding: 2rem 10px;
 }
+
+.skills-section ul {
+  margin-left: 25px;
+}
+
+.skills-section li {
+  /* list-style-type: '💾'; */
+  /* list-style-type: '🌊'; */
+  list-style-type: '✅';
+  padding: 0 10px;
+}
