@@ -3,7 +3,7 @@
     "title": "Bond Carbon Calculator App",
     "summary": "A SaaS web app to show the carbon impact of landscape design projects. Front end: React/Next.js with MUI & CSS Modules hosted on Vercel, back end: Strapi headless CMS hosted on Heroku. Heavy use of Cloudinary integration to provide large report downloads. Subscription features via Stripe.",
     "designer": "Flight LLC",
-    "caseStudy": "1 para case study",
+    "caseStudy": "My org was brought in to redesign and rebuild the v1 MVP on an entirely new platform. We were able to vastly improve useability, performance, and security while adding major features such as fully customized report downloads.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582227/fox-4-screenshots/BOND-main-calculator-scrnli_900_f1lwos.png",
     "imageHeight": 310,
     "liveLink": ""
@@ -12,7 +12,7 @@
     "title": "Ventra Health",
     "summary": "WordPress site for major healthcare industry Revenue Cycle Management corporation, custom child theme built with GeneratePress / GenerateBlocks, including a suite of custom Gutenberg Blocks matching the design modules, to make adding new content easily follow the design system.",
     "designer": "Polytechnic",
-    "caseStudy": "1 para case study",
+    "caseStudy": "As part of a rebrand we moved the client's site from an outdated CMS, with a full redesign and expanded features including client selectable modules and 3rd party content that followed the new design system. Accessibility and performance were also greatly increased.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582286/fox-4-screenshots/ventra-health-ss-900_eprsyd.png",
     "imageHeight": 310,
     "liveLink": "https://www.ventrahealth.com"
@@ -21,7 +21,7 @@
     "title": "IDVerse",
     "summary": "WordPress site for international facial verification company, custom child theme built with GenerateBlocks to allow the client to add and control content to a high degree.",
     "designer": "Polytechnic",
-    "caseStudy": "1 para case study",
+    "caseStudy": "A company rebrand presented the opportunity to rebuild the public facing website with modern design practices, excellent accessibility, and full client editing capabilities.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582262/fox-4-screenshots/idverse-screenshot-above-fold_riglsl.png",
     "imageHeight": 310,
     "liveLink": ""
@@ -30,7 +30,7 @@
     "title": "Landpaths",
     "summary": "WordPress site for a nature outreach nonprofit. Uses ACF for all content elements. Custom child theme for Astra.",
     "designer": "Flight LLC",
-    "caseStudy": "1 para case study",
+    "caseStudy": "The client needed to be able to present a large amount of content to the public in a visitor-friendly way while making content management easy for their team. We built a modular design system with full client editing ability leveraging ACF.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582263/fox-4-screenshots/landpaths-screenshot-orig-900_cyj4se.png",
     "imageHeight": 350,
     "liveLink": "https://www.landpaths.org/get-kids-outside/"

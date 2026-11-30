@@ -12,7 +12,8 @@ export const foxSkills = {
     'Heroku, Vercel, Netlify, Render, MongoDb Atlas, Pantheon, WPEngine, Flywheel, AWS, cPanel, Plesk, etc',
   testing: 'Jest, Vitest, RTL, Cypress, Playwright',
   sdks: 'Cloudinary SDK, Stripe SDK, Clerk',
-  ui_frameworks: 'Tailwind, shadcn/ui, MUI, Bootstrap, Foundation, jQuery',
+  ui_frameworks:
+    'Tailwind, SASS, shadcn/ui, MUI, Bootstrap, Foundation, jQuery',
   os: 'Bash/zsh, Mac OS, Linux(Ubuntu, Debian, CentOS), Apache, nginx',
   editors: 'VS Code, Github Copilot, Claude Code, Sublime Text, Vim, nano',
   collaboration:

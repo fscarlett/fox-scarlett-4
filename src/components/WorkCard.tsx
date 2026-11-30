@@ -26,7 +26,7 @@ function WorkCard({ workItem }: { workItem: WorkItem }) {
         <h3>{workItem.title}</h3>
         <p>{workItem.summary}</p>
         <p>Design by: {workItem.designer}</p>
-        <p>{workItem.caseStudy}</p>
+        <p className={styles['case-study']}>{workItem.caseStudy}</p>
         <Link
           href={liveLinkUrl.toString()}
           target='_blank'
