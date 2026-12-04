@@ -1,3 +1,4 @@
+import clsx from 'clsx'
 import styles from '../styles/SkillsSection.module.css'
 import '../app/globals.css'
 import SkillsCard from './SkillsCard'
@@ -5,7 +6,7 @@ import { foxSkills } from '../data/skills'
 
 function SkillsSection() {
   return (
-    <section className={styles['skills-section']} id='skills'>
+    <section className={clsx('section', styles['skills-section'])} id='skills'>
       <div className='container'>
         <h2>Skills</h2>
         <div className={styles['skills-cards']}>
