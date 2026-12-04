@@ -1,6 +1,6 @@
 export const foxSkills = {
   languages: 'JavaScript, ES6+, TypeScript, PHP, HTML, CSS',
-  frameworks: 'React, Next.js, Strapi, Sanity',
+  frameworks: 'React, Next.js, React Router, Vite, Strapi, Sanity',
   node: 'Node.js, Express, npm, yarn, EJS',
   devops: 'Git, Github, Docker, Cloudflare',
   wordpress:

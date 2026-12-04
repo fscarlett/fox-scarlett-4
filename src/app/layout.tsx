@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Lexend_Deca, IBM_Plex_Sans } from 'next/font/google'
 import './globals.css'
 import Footer from '../components/Footer'
+import Header from '../components/Header'
 
 const lexendDeca = Lexend_Deca({
   variable: '--font-lexend-deca',
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       className={`${lexendDeca.variable} ${ibmPlexSans.variable}`}
     >
       <body>
+        <Header />
         {children}
         <Footer />
       </body>

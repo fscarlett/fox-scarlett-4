@@ -5,7 +5,7 @@ import Navigation from './Navigation'
 
 function HomeIntro() {
   return (
-    <section className={styles['home-intro-section']}>
+    <section className={styles['home-intro-section']} id='top'>
       <div className='container'>
         <h1 className={styles['home-intro-title']}>Fox Scarlett</h1>
         <h2>Web Developer</h2>
@@ -21,7 +21,7 @@ function HomeIntro() {
         </p>
         <Nap />
 
-        <Navigation />
+        {/* <Navigation /> */}
       </div>
     </section>
   )
