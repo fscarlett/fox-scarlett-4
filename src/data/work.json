@@ -3,7 +3,7 @@
     "title": "Bond Carbon Calculator App",
     "summary": "A SaaS web app to show the carbon impact of landscape design projects. Front end: React/Next.js with MUI & CSS Modules hosted on Vercel, back end: Strapi headless CMS hosted on Heroku. Heavy use of Cloudinary integration to provide large report downloads. Subscription features via Stripe.",
     "designer": "Flight LLC",
-    "caseStudy": "My org was brought in to redesign and rebuild the v1 MVP on an entirely new platform. We were able to vastly improve useability, performance, and security while adding major features such as fully customized report downloads.",
+    "caseStudy": "My org was brought in to redesign and rebuild the v1 MVP on an entirely new platform. We were able to vastly improve useability, performance, and security while adding major features such as fully customized report downloads. Following the launch of the new app, I was brought on direct to oversee ongoing development and feature enhancements.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582227/fox-4-screenshots/BOND-main-calculator-scrnli_900_f1lwos.png",
     "imageHeight": 310,
     "liveLink": ""
@@ -21,7 +21,7 @@
     "title": "IDVerse",
     "summary": "WordPress site for international facial verification company, custom child theme built with GenerateBlocks to allow the client to add and control content to a high degree.",
     "designer": "Polytechnic",
-    "caseStudy": "A company rebrand presented the opportunity to rebuild the public facing website with modern design practices, excellent accessibility, and full client editing capabilities.",
+    "caseStudy": "A company rebrand presented the opportunity to rebuild the public facing website with modern design practices, excellent accessibility, and full client editing capabilities enabling far more effective marketing. In the 18 months subsequent to the relaunch, the client experienced rapid growth and was acquired.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582262/fox-4-screenshots/idverse-screenshot-above-fold_riglsl.png",
     "imageHeight": 310,
     "liveLink": ""
@@ -46,7 +46,7 @@
   },
   {
     "title": "SPK Associates",
-    "summary": "WordPress site for a packaging / display design and production house with major brand clients. Custom child theme of GeneratePress.",
+    "summary": "WordPress site for a packaging / display design and production house with household name major brand clients. Custom child theme of GeneratePress.",
     "designer": "Fox Scarlett",
     "caseStudy": "The site rebuild built off the existing branding with a modernized style and revamped copy and SEO. The focus is on displaying the major clients in the company's history and keeping CTAs prominent.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582285/fox-4-screenshots/spk-ss-900_vdrvmm.png",
@@ -57,7 +57,7 @@
     "title": "Shop Petaluma",
     "summary": "WordPress site to act as a live directory of local businesses in Petaluma, CA. Custom theme using custom post types, ACF and some interesting query filters to provide neighborhood focused pages.",
     "designer": "The Design Guild / Morgan Parrish",
-    "caseStudy": "The City of Petaluma and a local business group created an initiative to give local businesses a centralized place to have a digital presence. City wide promotions were also provided here. ",
+    "caseStudy": "The City of Petaluma and a local business group created an initiative to give local businesses a centralized place to have a digital presence. City wide promotions were also provided here. Over the course of the program, participation grew to over 250 businesses.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582284/fox-4-screenshots/shop-petaluma-screenshot-1500-compressor_gkss7g.png",
     "imageHeight": 340,
     "liveLink": ""
@@ -66,7 +66,7 @@
     "title": "Goebel Construction",
     "summary": "WordPress site for a construction company with major corporate and government clients. Built with page builder theme.",
     "designer": "The Design Guild / Morgan Parrish",
-    "caseStudy": "The need for improved SEO and a more engaging presentation drove a refresh of the existing site layout, adding a large number of case studies with extensive project site photography and detailed project descriptions to better showcase the company's work.",
+    "caseStudy": "The need for improved SEO and a more engaging presentation drove a refresh of the existing site layout, adding a large number of case studies with extensive project site photography and detailed project descriptions to better showcase the company's impressive work with demanding corporate projects.",
     "image": "https://res.cloudinary.com/foxscarlett/image/upload/v1795582227/fox-4-screenshots/goebel-screenshot-900_sinjq8.png",
     "imageHeight": 340,
     "liveLink": "https://www.goebelconstructioninc.com/"

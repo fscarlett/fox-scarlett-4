@@ -4,7 +4,7 @@
 }
 
 .home-intro-title {
-  text-transform: uppercase;
+  text-transform: capitalize;
   font-size: 70px;
   font-weight: bold;
   padding-top: 1rem;

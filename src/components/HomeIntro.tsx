@@ -1,7 +1,6 @@
 import styles from '../styles/HomeIntro.module.css'
 import '../app/globals.css'
 import Nap from './Nap'
-import Navigation from './Navigation'
 
 function HomeIntro() {
   return (

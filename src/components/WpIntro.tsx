@@ -20,7 +20,6 @@ function WpIntro() {
           Strapi, Sanity, etc etc
         </p>
         <Nap />
-        <p>nav</p>
       </div>
     </section>
   )
